@@ -1,0 +1,196 @@
+<!-- <!DOCTYPE html> -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="fontawasome/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Document</title>
+</head>
+
+<body>
+
+ 
+
+  <nav class="navbar navbar-dark bg-dark overflow-hidden">
+    <div class="container-fluid divBtn">
+    
+      <button class="navbar-toggler " type="button" id="navBtn"   data-bs-toggle="collapse"  data-bs-target="#navbarToggleExternalContent"  aria-controls="navbarToggleExternalContent" aria-expanded="false">
+        <span class="navbar-toggler-icon "></span>
+      </button>
+    
+      <i class="far fa-times-circle close d-none"></i>
+    
+    </div>
+
+
+
+    <div class="collapse" id="navbarToggleExternalContent">
+      <div class="bg-dark">
+
+        <ul class="navbar-nav ">
+         
+          <li class="nav-item item1 ">
+            <a class="nav-link active" aria-current="page" href="#">now_playing</a>
+           
+          </li>
+          <li class="nav-item item2">
+            <a class="nav-link text-decoration-none" href="#">popular</a>
+          </li>
+          <li class="nav-item item3">
+            <a class="nav-link text-decoration-none " href="#">top_rated</a>
+          </li>
+          <li class="nav-item item4">
+            <a class="nav-link text-decoration-none" id="trending" href="#">trending</a>
+          </li>
+          <li class="nav-item item5">
+            <a class="nav-link text-decoration-none" href="#">upcoming</a>
+          </li>
+          <li class="nav-item item6">
+            <a class="nav-link text-decoration-none" href="#form">Contact Us</a>
+          </li>
+
+        </ul>
+       
+      </div>
+    </div>
+    
+
+    <div class="container icons w-50 ">
+      <i class="fab fa-facebook-f text-white "></i>
+      <i class="fab fa-twitter text-white"></i>
+      <i class="fas fa-globe text-white"></i>
+     
+
+
+    </div>
+
+    <div class="container-fluid text-white copy"> Copyright Â© 2019 All Rights Reserved.</div>
+
+
+  </nav>
+
+
+
+  <section class="allMovie container w-75">
+    <div class="row">
+      <div class="col-lg-6">
+
+        <div class="firstSearch">
+          <input type="text" class="form-control" placeholder="Get Movies By Word" id="getMovies">
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="secondSearch">
+          <input type="text" class="form-control" placeholder="Search" id="search">
+        </div>
+      </div>
+
+    </div>
+
+   
+
+    <div class="row moviesContainer" id="moviesContainer">
+
+
+
+    </div>
+
+
+  </section> 
+
+
+
+
+  <div class="form container " id="form">
+    <h2>Contact Us</h2>
+    <div class="row ">
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="text" placeholder="Enter your Name" class="form-control name " id="name">
+          <div class="alert alert-danger d-none" id="alertName">
+            <strong>Your name is not valid</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="email" placeholder="Enter your Email" class="form-control email " id="email">
+          <div class="alert alert-danger d-none" id="alertEmail">
+            <strong>Your email is not valid</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="text" placeholder="Enter Phone" class="form-control phone" id="phone">
+          <div class="alert alert-danger d-none" id="alertPhone">
+            <strong>Enter valid phone</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="text" placeholder="Enter Age" class="form-control age" id="age">
+          <div class="alert alert-danger d-none" id="alertAge">
+            <strong>Enter valid age</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="password" placeholder="Enter Password" class="form-control password" id="password">
+          <div class="alert alert-danger d-none" id="alertPassword">
+            <strong>entre valid password *Minimum eight characters, at least one letter and one number:*</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="p-3">
+          <input type="password" placeholder="Enter Repassword " class="form-control RePassword" id="RePassword">
+          <div class="alert alert-danger d-none" id="alertPass">
+            <strong>Enter valid Repassword</strong>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+    <button class="bg-transparent btn btn-outline-danger" n id="submit">Submit</button>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/java.js"></script>
+</body>
+
+</html>

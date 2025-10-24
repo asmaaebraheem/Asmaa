@@ -1,0 +1,108 @@
+
+.navbar{
+    position: fixed;
+    width:80px;
+    height: 100vh;
+    z-index: 8765;
+}
+.collapse{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+}
+body{
+
+    color: white;
+    background-color: #0d0d0d;
+    font-family: 'Segoe UI Light', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-item{
+   margin-left: 25px;
+}
+
+.icons{
+    margin-top: 300px;
+    margin-right: 150px;
+   
+}
+#navBtn{
+margin-right: 5px;
+
+}
+.close{
+
+    position: absolute;
+    right: 15px;
+    top: 60%;
+    font-size: 30px;
+}
+.form-control{
+    border:none;
+    border-bottom:2PX solid white;
+    text-align: center;
+    background-color:#0d0d0d ;
+    
+
+}
+.form{
+    width: 60%;
+}
+.alert{
+    background-color: #f8d7da ;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.firstSearch,.secondSearch{
+    border:none;
+    border-bottom:1px solid white;
+    text-align: center;
+    background-color:#0d0d0d ; 
+    margin-top: 40px;
+}
+
+.whiteDiv{
+   
+    background-color: rgb(255, 255, 255,.5);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+   text-align: center;
+   transition: all 1s;
+   border-radius: 4px;
+   color: black;
+}
+.movie:hover .whiteDiv{
+    top: 0;
+
+}
+.movie{
+    position: relative;
+    margin-top: 23px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+.img{
+    border-radius: 4px;
+    width: 100%;
+    height: 450px;
+}
+
+h2{
+    margin-top: 40px;
+}
+.moviesContainer{
+    margin-top: 40px;
+}
+
+
+
+
+
+
+
+
